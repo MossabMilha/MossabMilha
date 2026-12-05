@@ -1,72 +1,91 @@
-# Hey! I'm Mossab 👋
+
+<h1 align="center">Hey, I'm Mossab</h1>
+
+<h3 align="center">
+  Software Engineer · Backend Engineering · Software Architecture
+</h3>
 
 <div align="center">
-  
-### 💭 *"The only one who can beat me is me."* — Aomine Daiki
-### 💭 *"Rest at the end, not in the middle."* — Kobe Bbryant
-  
-</div>
 
-## 🚀 **About Me**
+*"The only one who can beat me is me."* — Aomine Daiki
 
-Backend Developer specialized in designing robust and practical application systems using Java Spring Boot and Laravel, with solid experience in API design, system architecture, database security, and backend performance optimization.
+*"Rest at the end, not in the middle."* — Kobe Bryant
 
-When I'm not coding, I'm exploring ethical hacking techniques and contributing to open-source projects. I believe in writing clean, efficient code and staying updated with the latest technology trends.
+<br/>
 
-## 💻 Skills & Technologies
-
-<div align="center">
-  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-  
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![ProxySQL](https://img.shields.io/badge/ProxySQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/mossab-milha-190638260/)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:mossabmilha.m@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=58A6FF)](https://www.instagram.com/mossab_milha/)
 
 </div>
 
-## 📊 **GitHub Activity**
+---
+
+## About Me
+
+I'm a software engineering student passionate about backend engineering, software architecture, distributed systems and DevOps.
+
+I enjoy designing secure, scalable and maintainable systems, solving complex technical problems and transforming ideas into practical software solutions.
+
+Software engineering is more than a career path for me. It's something I genuinely enjoy, whether I'm exploring new technologies, experimenting with ideas or building something from scratch in my free time.
+
+- Engineering studies at **ENSAH & ISTY — UVSQ**.
+- **Oracle Certified Professional — Java SE 17 Developer**.
+- Passionate about backend engineering and software architecture.
+- Interested in cybersecurity and secure distributed systems.
+- Exploring AI integration and intelligent software systems.
+- Interested in entrepreneurship and technological innovation.
+
+---
+
+## Technical Stack
 
 <div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=MossabMilha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&icon_color=58A6FF&text_color=C9D1D9&title_color=58A6FF" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=MossabMilha&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B35&currStreakLabel=58A6FF" width="49%" />
-  
+
+### Programming Languages
+
+[![Languages](https://skillicons.dev/icons?i=java,python,php,c,cpp,js,kotlin,dart&perline=8)](https://skillicons.dev)
+
+### Backend & Frameworks
+
+[![Backend](https://skillicons.dev/icons?i=spring,fastapi,laravel,hibernate,flask&perline=8)](https://skillicons.dev)
+
+### Databases & Storage
+
+[![Databases](https://skillicons.dev/icons?i=postgres,mysql,redis,aws&perline=8)](https://skillicons.dev)
+
+### DevOps & Infrastructure
+
+[![DevOps](https://skillicons.dev/icons?i=docker,kubernetes,jenkins,git,github,githubactions,linux,bash&perline=8)](https://skillicons.dev)
+
+### Mobile & Web Development
+
+[![Development](https://skillicons.dev/icons?i=flutter,androidstudio,html,css&perline=8)](https://skillicons.dev)
+
+### Development Environment
+
+[![Tools](https://skillicons.dev/icons?i=idea,pycharm,webstorm,vscode,postman&perline=8)](https://skillicons.dev)
+
 </div>
+
+---
+
+## Certifications
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MossabMilha&custom_title=Contribution%20Graph&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FF6B35&area=true&hide_border=true" width="100%" />
+
+![Oracle](https://img.shields.io/badge/ORACLE-Certified_Professional-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+**Oracle Certified Professional — Java SE 17 Developer**
+
 </div>
 
-
-
-
-
-## 🤝 **Let's Connect**
+---
 
 <div align="center">
-  
-  <a href="https://www.linkedin.com/in/mossab-milha-190638260/" target="_blank">
-    <img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mossabmilha.m@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/📧_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.instagram.com/mossab_milha/" target="_blank">
-    <img src="https://img.shields.io/badge/📸_Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  
-</div>
 
+**Build. Learn. Improve. Repeat.**
+
+*Engineering is not just about making things work, but understanding why they work.*
+
+</div>
